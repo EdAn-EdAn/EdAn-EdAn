@@ -1,34 +1,58 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Edward Anish — AI/ML & Full-Stack Developer" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Edward Anish — Computational Physics, Hardware Prototyping & Applied ML" width="100%" />
 
   <br/><br/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3200&pause=1000&color=C5A059&center=true&vCenter=true&width=640&lines=Full-Stack+%26+AI%2FML+Developer;Microservices+%26+Graph+Fault+Detection;Real-Time+LLM+Workflows+%26+Intelligent+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3200&pause=1000&color=C5A059&center=true&vCenter=true&width=680&lines=Computational+Physics+%26+Applied+ML;CFD+%C2%B7+FEA+%C2%B7+Physics-Coupled+Neural+Networks;Hardware+Prototyping+%26+Scientific+Computing" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
-## About Me
-
-- **Focus:** Building practical AI/ML applications, real-time LLM tools, and resilient microservice architectures.
-- **Exploring:** PyTorch, LangChain / LLM agents, graph-based fault detection, and scalable backend systems.
-- **Reach me:** [`edward.0.anish@gmail.com`](mailto:edward.0.anish@gmail.com)
+> My work sits at the intersection of **computational physics**, **hardware prototyping**, and **applied machine learning**—building models grounded in physical laws rather than treating data in a vacuum.
 
 <br/>
 
-## AI / ML & Core Stack
+## What I Work On
 
+- **Computational Fluid Dynamics & FEA:** Transient aerodynamic and hydrodynamic simulations (*Ansys*) for hybrid vertical-axis wind turbines and breakwater wave-energy systems, alongside generative design and structural analysis.
+- **Physics-Coupled & Graph ML:** Hybrid architectures pairing neural networks with domain solvers—including multi-view CNNs coupled with inverse bioheat solvers for medical thermography, and Graph Attention Networks for microservice root-cause analysis (*MicroGBPM*).
+- **Prototyping & Tooling:** 3D scanning, CAD modeling, and scientific computing workflows using Python, MATLAB, and LaTeX.
+
+<br/>
+
+## Core Stack
+
+**Simulation & CAD**
+<p align="left">
+  <img src="https://img.shields.io/badge/Ansys_Fluent-161920?style=for-the-badge&logo=ansys&logoColor=C5A059" alt="Ansys Fluent" />
+  <img src="https://img.shields.io/badge/SolidWorks-161920?style=for-the-badge&logo=dassaultsystemes&logoColor=C81D31" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/Fusion_360-161920?style=for-the-badge&logo=autodesk&logoColor=10B981" alt="Fusion 360" />
+</p>
+
+**ML & Scientific Computing**
 <p align="left">
   <img src="https://img.shields.io/badge/Python-161920?style=for-the-badge&logo=python&logoColor=10B981" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-161920?style=for-the-badge&logo=pytorch&logoColor=C81D31" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/LangChain-161920?style=for-the-badge&logo=langchain&logoColor=10B981" alt="LangChain" />
-  <img src="https://img.shields.io/badge/NumPy-161920?style=for-the-badge&logo=numpy&logoColor=C5A059" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-161920?style=for-the-badge&logo=pandas&logoColor=F5F2EB" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Git-161920?style=for-the-badge&logo=git&logoColor=C81D31" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-161920?style=for-the-badge&logo=docker&logoColor=10B981" alt="Docker" />
+  <img src="https://img.shields.io/badge/TensorFlow-161920?style=for-the-badge&logo=tensorflow&logoColor=C5A059" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/NumPy-161920?style=for-the-badge&logo=numpy&logoColor=10B981" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-161920?style=for-the-badge&logo=plotly&logoColor=F5F2EB" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/MATLAB-161920?style=for-the-badge&logo=mathworks&logoColor=C81D31" alt="MATLAB" />
 </p>
+
+**Systems & Docs**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-161920?style=for-the-badge&logo=git&logoColor=C81D31" alt="Git" />
+  <img src="https://img.shields.io/badge/Firebase-161920?style=for-the-badge&logo=firebase&logoColor=C5A059" alt="Firebase" />
+  <img src="https://img.shields.io/badge/LaTeX-161920?style=for-the-badge&logo=latex&logoColor=10B981" alt="LaTeX" />
+</p>
+
+<br/>
+
+## Currently
+
+Leading technical research initiatives at **TAM-VIT**, running offshore wind-wave CFD benchmarks, and preparing manuscripts for **IEEE** and **Nature** portfolio journals.
 
 <br/>
 

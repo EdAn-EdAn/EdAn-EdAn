@@ -49,8 +49,8 @@
   <path d="M1172 268 V284 C1172 290.627 1166.627 296 1160 296 H1144" stroke="#C81D31" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
 
   <!-- Top Eyebrow Label -->
-  <text x="600" y="92" text-anchor="middle" fill="#10B981" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="5">
-    NOCTURNAL SYSTEMS  ·  AI &amp; FULL-STACK
+  <text x="600" y="92" text-anchor="middle" fill="#10B981" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="4.5">
+    COMPUTATIONAL PHYSICS  ·  HARDWARE  ·  APPLIED ML
   </text>
 
   <!-- Editorial Serif Name -->
@@ -67,16 +67,16 @@
   </circle>
 
   <!-- Tagline -->
-  <text x="600" y="228" text-anchor="middle" fill="#A3A8B8" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="400" letter-spacing="1.2">
-    Building intelligent apps, microservices, and practical AI/ML tooling
+  <text x="600" y="228" text-anchor="middle" fill="#A3A8B8" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="16.5" font-weight="400" letter-spacing="0.8">
+    Building models grounded in physical laws rather than treating data in a vacuum
   </text>
 
   <!-- Subtle Emerald/Ruby Pill Indicators -->
-  <g transform="translate(468, 252)">
-    <rect x="0" y="0" width="122" height="22" rx="11" fill="#043927" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="61" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">PYTORCH · LLMS</text>
+  <g transform="translate(446, 252)">
+    <rect x="0" y="0" width="144" height="22" rx="11" fill="#043927" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="72" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">CFD &amp; FEA · ANSYS</text>
 
-    <rect x="142" y="0" width="122" height="22" rx="11" fill="#9B111E" fill-opacity="0.45" stroke="#C81D31" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="203" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">SYSTEMS · DATA</text>
+    <rect x="164" y="0" width="144" height="22" rx="11" fill="#9B111E" fill-opacity="0.45" stroke="#C81D31" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="236" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">PHYSICS-COUPLED ML</text>
   </g>
 </svg>
