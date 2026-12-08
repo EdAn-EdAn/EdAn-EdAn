@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <!-- Midnight Canvas Base -->
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0B0E"/>
+      <stop offset="50%" stop-color="#111317"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </linearGradient>
+
+    <!-- Deep Emerald & Pigeon Blood Ruby Vignettes -->
+    <radialGradient id="emeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#043927" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0E7C5B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rubyGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 235) rotate(-15) scale(400 210)">
+      <stop offset="0%" stop-color="#9B111E" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#C81D31" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm Gold Hairline Gradient -->
+    <linearGradient id="goldLine" x1="260" y1="0" x2="940" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C5A059" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#C5A059" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F5F2EB" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#C5A059" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#C5A059" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle Velvet Slate Card Gradient -->
+    <linearGradient id="slateCard" x1="0" y1="24" x2="0" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D212A" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#161920" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#canvasBg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#emeraldGlow)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#rubyGlow)"/>
+
+  <!-- Velvet Slate Inner Frame -->
+  <rect x="28" y="24" width="1144" height="272" rx="12" fill="url(#slateCard)" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Subtle Corner Jewel Accents -->
+  <path d="M28 52 V36 C28 29.373 33.373 24 40 24 H56" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M1172 268 V284 C1172 290.627 1166.627 296 1160 296 H1144" stroke="#C81D31" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Top Eyebrow Label -->
+  <text x="600" y="92" text-anchor="middle" fill="#10B981" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="5">
+    NOCTURNAL SYSTEMS  ·  AI &amp; FULL-STACK
+  </text>
+
+  <!-- Editorial Serif Name -->
+  <text x="600" y="162" text-anchor="middle" fill="#F5F2EB" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="64" font-weight="600" letter-spacing="2">
+    Edward Anish
+  </text>
+
+  <!-- Warm Gold Hairline Divider -->
+  <rect x="260" y="186" width="680" height="1" fill="url(#goldLine)"/>
+
+  <!-- Animated Center Jewel Dot -->
+  <circle cx="600" cy="186.5" r="3.5" fill="#C81D31">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Tagline -->
+  <text x="600" y="228" text-anchor="middle" fill="#A3A8B8" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="400" letter-spacing="1.2">
+    Building intelligent apps, microservices, and practical AI/ML tooling
+  </text>
+
+  <!-- Subtle Emerald/Ruby Pill Indicators -->
+  <g transform="translate(468, 252)">
+    <rect x="0" y="0" width="122" height="22" rx="11" fill="#043927" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="61" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">PYTORCH · LLMS</text>
+
+    <rect x="142" y="0" width="122" height="22" rx="11" fill="#9B111E" fill-opacity="0.45" stroke="#C81D31" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="203" y="15" text-anchor="middle" fill="#F5F2EB" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">SYSTEMS · DATA</text>
+  </g>
+</svg>
