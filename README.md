@@ -59,7 +59,7 @@ Leading technical research initiatives at **TAM-VIT**, running offshore wind-wav
 ## GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=EdAn-EdAn&show_icons=true&bg_color=0A0B0E&title_color=F5F2EB&text_color=A3A8B8&icon_color=10B981&border_color=1D212A&hide_border=false" alt="Edward Anish GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EdAn-EdAn&theme=github_dark" alt="Edward Anish GitHub Stats" />
   &nbsp;
   <img height="175" src="https://streak-stats.demolab.com/?user=EdAn-EdAn&background=0A0B0E&border=1D212A&stroke=1D212A&ring=10B981&fire=C81D31&currStreakNum=F5F2EB&sideNums=F5F2EB&currStreakLabel=C5A059&sideLabels=A3A8B8&dates=A3A8B8" alt="Edward Anish GitHub Streak" />
 </div>
