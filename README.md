@@ -56,6 +56,14 @@ Leading technical research initiatives at **TAM-VIT**, running offshore wind-wav
 
 <br/>
 
+## GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://streak-stats.demolab.com/?user=EdAn-EdAn&background=0A0B0E&border=1D212A&stroke=1D212A&ring=10B981&fire=C81D31&currStreakNum=F5F2EB&sideNums=F5F2EB&currStreakLabel=C5A059&sideLabels=A3A8B8&dates=A3A8B8" alt="Edward Anish GitHub Streak" />
+</div>
+
+<br/>
+
 <div align="center">
   <a href="mailto:edward.0.anish@gmail.com">
     <img src="https://img.shields.io/badge/Email-edward.0.anish%40gmail.com-9B111E?style=for-the-badge&logo=gmail&logoColor=F5F2EB" alt="Email" />
