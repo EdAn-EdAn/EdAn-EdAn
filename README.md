@@ -1,33 +1,73 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Edward Anish — Research portfolio" />
+  <img src="./assets/hero-banner.svg" alt="Edward Anish — Computational Physics, Hardware Prototyping & Applied ML" width="100%" />
+
   <br/><br/>
-  <a href="mailto:edward.0.anish@gmail.com">Contact</a> &nbsp;·&nbsp; <a href="https://github.com/EdAn-EdAn?tab=repositories">Repositories</a>
-</div>01 / Research philosophy
-I work across mechanical engineering, computational physics and applied machine learning. My interests lie in combining numerical solvers, data-driven models and physical experimentation to solve engineering problems.
 
-Mechanical Engineering · Smart Manufacturing · AI/ML
-Vellore Institute of Technology
-02 / Selected research & engineering
-<table><tr><td width="50%"><img src="./assets/project-01.svg" alt="Airfoil inverse design"/><br/>Geometry parameterization, aerodynamic surrogate models and constrained inverse optimization.</td><td width="50%"><img src="./assets/project-02.svg" alt="Breast thermography"/><br/>Multi-view thermal imaging coupled with numerical bioheat inverse modeling.</td></tr>
-<tr><td><img src="./assets/project-03.svg" alt="MicroGBPM"/><br/>Graph attention networks for microservice root-cause localization.</td><td><img src="./assets/project-04.svg" alt="Wind energy systems"/><br/>Vertical-axis and Archimedes turbine design, simulation and prototyping.</td></tr>
-<tr><td><img src="./assets/project-05.svg" alt="Wave energy systems"/><br/>Exploring breakwater geometries and wave-energy conversion concepts.</td><td><img src="./assets/project-06.svg" alt="Additive assembly"/><br/>Segmented aeroengine casing design and joint-level structural analysis.</td></tr></table>03 / Technical repertoire
-Discipline	Methods & tools
-Numerical engineering	ANSYS Fluent · CFD · FEA · QBlade
-Scientific machine learning	PyTorch · TensorFlow · scikit-learn · CNNs · GNNs
-Scientific computing	Python · MATLAB · NumPy · Matplotlib
-Design & fabrication	SolidWorks · Fusion 360 · 3D scanning · Additive manufacturing
-Research infrastructure	Git · LaTeX · Firebase
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3200&pause=1000&color=C5A059&center=true&vCenter=true&width=680&lines=Computational+Physics+%26+Applied+ML;CFD+%C2%B7+FEA+%C2%B7+Physics-Coupled+Neural+Networks;Hardware+Prototyping+%26+Scientific+Computing" alt="Typing SVG" />
+  </a>
+</div>
 
+<br/>
 
-04 / Current direction
-Research initiatives at TAM-VIT, offshore wind-wave CFD investigations, and manuscript preparation at the intersection of engineering and machine learning.
-<details><summary><b>Additional research interests</b></summary>
-<br/>Foundation models, physics-coupled neural networks, renewable energy systems and computational inverse problems.
-</details>05 / Development activity
+> My work sits at the intersection of **computational physics**, **hardware prototyping**, and **applied machine learning**—building models grounded in physical laws rather than treating data in a vacuum.
+
+<br/>
+
+## What I Work On
+
+- **Computational Fluid Dynamics & FEA:** Transient aerodynamic and hydrodynamic simulations (*Ansys*) for hybrid vertical-axis wind turbines and breakwater wave-energy systems, alongside generative design and structural analysis.
+- **Physics-Coupled & Graph ML:** Hybrid architectures pairing neural networks with domain solvers—including multi-view CNNs coupled with inverse bioheat solvers for medical thermography, and Graph Attention Networks for microservice root-cause analysis (*MicroGBPM*).
+- **Prototyping & Tooling:** 3D scanning, CAD modeling, and scientific computing workflows using Python, MATLAB, and LaTeX.
+
+<br/>
+
+## Core Stack
+
+**Simulation & CAD**
+<p align="left">
+  <img src="https://img.shields.io/badge/Ansys_Fluent-161920?style=for-the-badge&logo=ansys&logoColor=C5A059" alt="Ansys Fluent" />
+  <img src="https://img.shields.io/badge/SolidWorks-161920?style=for-the-badge&logo=dassaultsystemes&logoColor=C81D31" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/Fusion_360-161920?style=for-the-badge&logo=autodesk&logoColor=10B981" alt="Fusion 360" />
+</p>
+
+**ML & Scientific Computing**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-161920?style=for-the-badge&logo=python&logoColor=10B981" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-161920?style=for-the-badge&logo=pytorch&logoColor=C81D31" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-161920?style=for-the-badge&logo=tensorflow&logoColor=C5A059" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/NumPy-161920?style=for-the-badge&logo=numpy&logoColor=10B981" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-161920?style=for-the-badge&logo=plotly&logoColor=F5F2EB" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/MATLAB-161920?style=for-the-badge&logo=mathworks&logoColor=C81D31" alt="MATLAB" />
+</p>
+
+**Systems & Docs**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-161920?style=for-the-badge&logo=git&logoColor=C81D31" alt="Git" />
+  <img src="https://img.shields.io/badge/Firebase-161920?style=for-the-badge&logo=firebase&logoColor=C5A059" alt="Firebase" />
+  <img src="https://img.shields.io/badge/LaTeX-161920?style=for-the-badge&logo=latex&logoColor=10B981" alt="LaTeX" />
+</p>
+
+<br/>
+
+## Currently
+
+Leading technical research initiatives at **TAM-VIT**, running offshore wind-wave CFD benchmarks, and preparing manuscripts for **IEEE** and **Nature** portfolio journals.
+
+<br/>
+
+## GitHub Analytics
+
 <div align="center">
-<img src="https://streak-stats.demolab.com/?user=EdAn-EdAn&amp;background=101513&amp;border=514B39&amp;ring=C5A66B&amp;fire=5AA58B&amp;currStreakNum=E9E5DA&amp;sideNums=E9E5DA&amp;currStreakLabel=C5A66B&amp;sideLabels=A6B4AB&amp;dates=A6B4AB" alt="GitHub contribution streak" />
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=EdAn-EdAn&amp;color=356B58&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views" />
-<br/><br/>
-<img src="./assets/footer.svg" width="100%" alt="EA monogram"/>
+  <img height="175" src="https://streak-stats.demolab.com/?user=EdAn-EdAn&background=0A0B0E&border=1D212A&stroke=1D212A&ring=10B981&fire=C81D31&currStreakNum=F5F2EB&sideNums=F5F2EB&currStreakLabel=C5A059&sideLabels=A3A8B8&dates=A3A8B8" alt="Edward Anish GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="mailto:edward.0.anish@gmail.com">
+    <img src="https://img.shields.io/badge/Email-edward.0.anish%40gmail.com-9B111E?style=for-the-badge&logo=gmail&logoColor=F5F2EB" alt="Email" />
+  </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=EdAn-EdAn&color=0E7C5B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
