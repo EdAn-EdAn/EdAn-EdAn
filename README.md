@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Edward Anish — Computational Physics, Hardware Prototyping & Applied ML" width="100%" />
+  <img src="./assets/hero-banner.png" alt="Edward Anish — Computational Physics, Hardware Prototyping & Applied ML" width="100%" />
 
   <br/><br/>
 
