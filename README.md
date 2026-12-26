@@ -13,7 +13,7 @@
     <img alt="Explore Portfolio" src="https://img.shields.io/badge/Explore_Portfolio-9B111E?style=for-the-badge&logo=vercel&logoColor=F5F2EB" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/your-linkedin-handle/">
+  <a href="https://www.linkedin.com/in/edward-anish/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161920?style=for-the-badge&logo=linkedin&logoColor=10B981" />
   </a>
   &nbsp;
