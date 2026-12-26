@@ -33,38 +33,38 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn"><img src="https://raw.githubusercontent.com/EdAn-EdAn/microgbpm-anomaly-gnn/main/hero_banner.svg" width="100%" alt="MicroGBPM Anomaly Root Cause GNN Banner" /></a>
-  <h3>MicroGBPM</h3>
-  <sub>🟢 RESEARCH · GRAPH ML</sub>
-  <p>Graph Attention Network architecture for anomaly detection and root-cause analysis across microservice topologies.</p>
-  <p><code>Python</code> <code>PyTorch</code> <code>GAT</code> <code>Microservices</code></p>
-  <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn">View repository ↗</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research"><img src="https://raw.githubusercontent.com/EdAn-EdAn/bioheat-thermography-research/main/hero_banner.svg" width="100%" alt="Bioheat Thermography Research Banner" /></a>
+  <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research"><img src="https://raw.githubusercontent.com/EdAn-EdAn/bioheat-thermography-research/main/hero_banner.svg" width="100%" alt="Physics-Informed Breast Cancer Thermography Hero" /></a>
   <h3>Bioheat Thermography</h3>
   <sub>🟢 RESEARCH · PHYSICS-ML</sub>
-  <p>Multi-view CNNs coupled with inverse bioheat solvers for physics-grounded medical thermography analysis.</p>
+  <p>Multi-view Late Fusion CNNs coupled with 2D axisymmetric Pennes bioheat inverse solvers for interpretable, non-invasive clinical triage.</p>
   <p><code>Python</code> <code>PyTorch</code> <code>Inverse Solver</code> <code>Thermography</code></p>
   <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research">View repository ↗</a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/EdAn-EdAn/spatial-audio-engine"><img src="https://raw.githubusercontent.com/EdAn-EdAn/spatial-audio-engine/main/hero_banner.svg" width="100%" alt="AURA 3D Spatial Audio Engine Banner" /></a>
+  <h3>Spatial Audio Engine</h3>
+  <sub>🟢 DSP · REAL-TIME AUDIO</sub>
+  <p>Real-time 48 kHz / 512-sample binaural spatializer and channel-separation DSP engine turning stereo audio into virtual 7.1 surround on headphones.</p>
+  <p><code>Python</code> <code>DSP</code> <code>Binaural</code> <code>7.1 Surround</code></p>
+  <a href="https://github.com/EdAn-EdAn/spatial-audio-engine">View repository ↗</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer"><img src="https://raw.githubusercontent.com/EdAn-EdAn/airfoil-shape-optimizer/main/hero_banner.svg" width="100%" alt="Airfoil Shape Optimizer Banner" /></a>
-  <h3>Airfoil Shape Optimizer</h3>
-  <sub>🟢 AERODYNAMICS · SURROGATE ML</sub>
-  <p>Inverse aerodynamic airfoil design using CST parameterization, Genetic Algorithms, and an uncertainty-regularized Random Forest surrogate.</p>
-  <p><code>Python</code> <code>CST</code> <code>Genetic Algorithm</code> <code>Scikit-Learn</code></p>
-  <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer">View repository ↗</a>
+  <a href="https://github.com/EdAn-EdAn/argument-mining-pipeline"><img src="https://raw.githubusercontent.com/EdAn-EdAn/argument-mining-pipeline/main/hero_banner.svg" width="100%" alt="AM Workspace — Argument Mining Pipeline" /></a>
+  <h3>Argument Mining Pipeline</h3>
+  <sub>🟢 NLP · TRANSFORMERS</sub>
+  <p>Document segmentation and claim vs. non-claim classification pairing 3-sentence context windows with fine-tuned BERT-Tiny and USE v4 baselines.</p>
+  <p><code>Python</code> <code>BERT-Tiny</code> <code>NLP</code> <code>USE v4</code></p>
+  <a href="https://github.com/EdAn-EdAn/argument-mining-pipeline">View repository ↗</a>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/EdAn-EdAn/llm-council-orchestrator"><img src="https://raw.githubusercontent.com/EdAn-EdAn/llm-council-orchestrator/main/hero_banner.svg" width="100%" alt="LLM Council Orchestrator Banner" /></a>
-  <h3>LLM Council Orchestrator</h3>
-  <sub>🟢 MULTI-MODEL · SYSTEMS</sub>
-  <p>Modular 3-stage multi-model deliberation pipeline with parallel dispatch, blind peer review, rank aggregation, and chairman synthesis.</p>
-  <p><code>Python</code> <code>FastAPI</code> <code>OpenRouter</code> <code>LLMs</code></p>
-  <a href="https://github.com/EdAn-EdAn/llm-council-orchestrator">View repository ↗</a>
+  <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn"><img src="https://raw.githubusercontent.com/EdAn-EdAn/microgbpm-anomaly-gnn/main/hero_banner.svg" width="100%" alt="MicroGBPM Anomaly Root Cause GNN Banner" /></a>
+  <h3>MicroGBPM</h3>
+  <sub>🟢 RESEARCH · GRAPH ML</sub>
+  <p>2-Layer Graph Attention Network (GAT) with topological Self-Time features to isolate cascading microservice faults.</p>
+  <p><code>Python</code> <code>PyTorch</code> <code>GAT</code> <code>Microservices</code></p>
+  <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn">View repository ↗</a>
 </td>
 </tr>
 </table>
