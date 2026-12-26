@@ -51,12 +51,12 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/EdAn-EdAn/argument-mining-pipeline"><img src="https://raw.githubusercontent.com/EdAn-EdAn/argument-mining-pipeline/main/hero_banner.svg" width="100%" alt="AM Workspace — Argument Mining Pipeline" /></a>
-  <h3>Argument Mining Pipeline</h3>
-  <sub>🟢 NLP · TRANSFORMERS</sub>
-  <p>Document segmentation and claim vs. non-claim classification pairing 3-sentence context windows with fine-tuned BERT-Tiny and USE v4 baselines.</p>
-  <p><code>Python</code> <code>BERT-Tiny</code> <code>NLP</code> <code>USE v4</code></p>
-  <a href="https://github.com/EdAn-EdAn/argument-mining-pipeline">View repository ↗</a>
+  <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer"><img src="https://raw.githubusercontent.com/EdAn-EdAn/airfoil-shape-optimizer/main/hero_banner.svg" width="100%" alt="Airfoil Shape Optimizer Banner" /></a>
+  <h3>Airfoil Shape Optimizer</h3>
+  <sub>🟢 AERODYNAMICS · SURROGATE ML</sub>
+  <p>Inverse aerodynamic airfoil design using CST parameterization, Genetic Algorithms, and an uncertainty-regularized Random Forest surrogate.</p>
+  <p><code>Python</code> <code>CST</code> <code>Genetic Algorithm</code> <code>Scikit-Learn</code></p>
+  <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer">View repository ↗</a>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn"><img src="https://raw.githubusercontent.com/EdAn-EdAn/microgbpm-anomaly-gnn/main/hero_banner.svg" width="100%" alt="MicroGBPM Anomaly Root Cause GNN Banner" /></a>
