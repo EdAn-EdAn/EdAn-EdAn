@@ -35,7 +35,8 @@
 <td width="50%" valign="top">
   <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research"><img src="https://raw.githubusercontent.com/EdAn-EdAn/bioheat-thermography-research/main/hero_banner.svg" width="100%" alt="Physics-Informed Breast Cancer Thermography Hero" /></a>
   <h3>Bioheat Thermography</h3>
-  <sub>🟢 RESEARCH · PHYSICS-ML</sub>
+  <sub>🟢 RESEARCH · PHYSICS-ML</sub><br/>
+  <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research/stargazers"><img src="https://img.shields.io/github/stars/EdAn-EdAn/bioheat-thermography-research?style=flat-square&logo=github&label=stars&color=C5A059&labelColor=161920" alt="Bioheat Thermography Stars" /></a>
   <p>Multi-view Late Fusion CNNs coupled with 2D axisymmetric Pennes bioheat inverse solvers for interpretable, non-invasive clinical triage.</p>
   <p><code>Python</code> <code>PyTorch</code> <code>Inverse Solver</code> <code>Thermography</code></p>
   <a href="https://github.com/EdAn-EdAn/bioheat-thermography-research">View repository ↗</a>
@@ -43,7 +44,8 @@
 <td width="50%" valign="top">
   <a href="https://github.com/EdAn-EdAn/spatial-audio-engine"><img src="https://raw.githubusercontent.com/EdAn-EdAn/spatial-audio-engine/main/hero_banner.svg" width="100%" alt="AURA 3D Spatial Audio Engine Banner" /></a>
   <h3>Spatial Audio Engine</h3>
-  <sub>🟢 DSP · REAL-TIME AUDIO</sub>
+  <sub>🟢 DSP · REAL-TIME AUDIO</sub><br/>
+  <a href="https://github.com/EdAn-EdAn/spatial-audio-engine/stargazers"><img src="https://img.shields.io/github/stars/EdAn-EdAn/spatial-audio-engine?style=flat-square&logo=github&label=stars&color=C5A059&labelColor=161920" alt="Spatial Audio Engine Stars" /></a>
   <p>Real-time 48 kHz / 512-sample binaural spatializer and channel-separation DSP engine turning stereo audio into virtual 7.1 surround on headphones.</p>
   <p><code>Python</code> <code>DSP</code> <code>Binaural</code> <code>7.1 Surround</code></p>
   <a href="https://github.com/EdAn-EdAn/spatial-audio-engine">View repository ↗</a>
@@ -53,7 +55,8 @@
 <td width="50%" valign="top">
   <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer"><img src="https://raw.githubusercontent.com/EdAn-EdAn/airfoil-shape-optimizer/main/hero_banner.svg" width="100%" alt="Airfoil Shape Optimizer Banner" /></a>
   <h3>Airfoil Shape Optimizer</h3>
-  <sub>🟢 AERODYNAMICS · SURROGATE ML</sub>
+  <sub>🟢 AERODYNAMICS · SURROGATE ML</sub><br/>
+  <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer/stargazers"><img src="https://img.shields.io/github/stars/EdAn-EdAn/airfoil-shape-optimizer?style=flat-square&logo=github&label=stars&color=C5A059&labelColor=161920" alt="Airfoil Shape Optimizer Stars" /></a>
   <p>Inverse aerodynamic airfoil design using CST parameterization, Genetic Algorithms, and an uncertainty-regularized Random Forest surrogate.</p>
   <p><code>Python</code> <code>CST</code> <code>Genetic Algorithm</code> <code>Scikit-Learn</code></p>
   <a href="https://github.com/EdAn-EdAn/airfoil-shape-optimizer">View repository ↗</a>
@@ -61,7 +64,8 @@
 <td width="50%" valign="top">
   <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn"><img src="https://raw.githubusercontent.com/EdAn-EdAn/microgbpm-anomaly-gnn/main/hero_banner.svg" width="100%" alt="MicroGBPM Anomaly Root Cause GNN Banner" /></a>
   <h3>MicroGBPM</h3>
-  <sub>🟢 RESEARCH · GRAPH ML</sub>
+  <sub>🟢 RESEARCH · GRAPH ML</sub><br/>
+  <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn/stargazers"><img src="https://img.shields.io/github/stars/EdAn-EdAn/microgbpm-anomaly-gnn?style=flat-square&logo=github&label=stars&color=C5A059&labelColor=161920" alt="MicroGBPM Stars" /></a>
   <p>2-Layer Graph Attention Network (GAT) with topological Self-Time features to isolate cascading microservice faults.</p>
   <p><code>Python</code> <code>PyTorch</code> <code>GAT</code> <code>Microservices</code></p>
   <a href="https://github.com/EdAn-EdAn/microgbpm-anomaly-gnn">View repository ↗</a>
